@@ -44,7 +44,7 @@ Tencent Cloud Lighthouse (Frankfurt), Node 20, systemd user service `p1`, Caddy 
 
 ## Credits and AI use
 
-Faces, hand gestures, single-figure actions, the 16 pair scenes and the silhouettes are hand-drawn pixel art by Yi Han in Piskel. Backgrounds of the nine scenes were painted by Wanning (project partner). The eight opening objects and the background of scene 9 (the moving truck) started from AI-generated images (Jimeng) that were then reduced to the pixel palette and edited. Music: see `assets/audio`. Code structure was planned with Claude; the state machine, timings, gesture rules and all text were written and decided by Yi Han.
+Faces, hand gestures, single-figure actions, the 16 pair scenes and the silhouettes are hand-drawn pixel art by Yi Han in Piskel. Backgrounds of the nine scenes were painted by Wanning (project partner). The eight opening objects and the background of scene 9 (the moving truck) started from AI-generated images (Jimeng) that were then reduced to the pixel palette and edited. Music: see `assets/audio`. Code: p5.js, ml5.js and Socket.io are public libraries. The server (`server.js`) and some parts of the sketch were written with an AI assistant (Claude); I could not write these myself, and I went through them afterwards to understand what each part does. The idea, the rules of the game, the timings, the gestures, all the text and every decision are mine.
 
 ## Version history
 
