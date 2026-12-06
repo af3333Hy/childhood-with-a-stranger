@@ -9,6 +9,28 @@ Video (60 s): https://af3333hy.github.io/creattech_websites/assets/video/ct1_p1_
 Portfolio page: https://af3333hy.github.io/creattech_websites/ (Creative Tech 1 > Projects)
 Single player test: add `&solo=1`. Skip the opening book: add `&skip=1`.
 
+## Pictures
+
+The opening book:
+
+![Opening book](docs/ct1_p1_final_opening_book.png)
+
+One round, two hands:
+
+![A round](docs/ct1_w6_p1_v7_rps_round.png)
+
+The memory book at the end:
+
+![Memory book](docs/ct1_p1_final_memory_book.png)
+
+Leave a memory:
+
+![Leave a memory](docs/ct1_p1_final_leave_memory.png)
+
+The end page:
+
+![End page](docs/ct1_p1_final_end_page.png)
+
 ## In 100 words
 
 A childhood, with a stranger is a two-player picture book. Two strangers each show one hand to the webcam; ml5 reads it as a feeling, a Socket.io server pairs the two feelings, and together they open one page of a childhood that neither of them lived: hand-drawn pixel silhouettes with a caption. After three rounds the pages are bound into a book. Childhood is not found, it is co-written in the present by two people out of shadows. After the crit I added a last page where the player leaves one memory of their own, so the next two strangers find a story that is partly theirs.
