@@ -6,6 +6,9 @@ Two strangers each hold a feeling in their hand. Round by round, their two feeli
 
 Live (two players, same room name): `https://43-165-7-157.sslip.io/?room=yourname`
 Video (60 s): https://af3333hy.github.io/creattech_websites/assets/video/ct1_p1_final_60s.mp4
+The same video is in this repository: [docs/p1_final_video_58s.mp4](docs/p1_final_video_58s.mp4)
+Mini pictorial (two A3 spreads, PDF): [docs/P1_mini_pictorial.pdf](docs/P1_mini_pictorial.pdf)
+Blog for this project (week 5): [docs/blog_week05_project1.pdf](docs/blog_week05_project1.pdf)
 Portfolio page: https://af3333hy.github.io/creattech_websites/ (Creative Tech 1 > Projects)
 Single player test: add `&solo=1`. Skip the opening book: add `&skip=1`.
 
@@ -30,6 +33,20 @@ Leave a memory:
 The end page:
 
 ![End page](docs/ct1_p1_final_end_page.png)
+
+Two players, two laptops (10 December 2026):
+
+![Two players](docs/2026-12-10_two_players_two_laptops.jpg)
+
+A hand in front of the webcam:
+
+![A hand at the webcam](docs/2026-12-10_hand_at_webcam.jpg)
+
+Typing one memory at the end:
+
+![Typing a memory](docs/2026-12-10_typing_a_memory.jpg)
+
+A clip of the two of us playing with our hands (not edited): [docs/2026-12-10_two_players_hands_at_webcam.mp4](docs/2026-12-10_two_players_hands_at_webcam.mp4)
 
 ## In 100 words
 
